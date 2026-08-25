@@ -7,10 +7,14 @@
   ],
   "permissions": [
     "core:default",
+    "core:window:allow-hide",
+    "core:window:allow-show",
+    "core:window:allow-set-focus",
     "opener:default",
     "fs:default",
     "fs:allow-download-write",
     "fs:allow-download-read",
-    "dialog:default"
+    "dialog:default",
+    "core:window:default"
   ]
 }
